@@ -36,3 +36,24 @@
     transform: rotate(360deg);
   }
 }
+.seacrh_box {
+  width: 500px;
+  padding: 5px;
+}
+.search_container {
+  width: 500px;
+  height: 300px;
+  border: 1px solid black;
+  margin-top: 5px;
+  overflow-y: scroll;
+  text-align: left;
+}
+.search_result {
+  display: block;
+  padding: 5px;
+  color: red;
+}
+.search_result:hover {
+  background-color: black;
+  cursor: pointer;
+}
